@@ -24,13 +24,13 @@ The entire application maps dense software engineering paradigms into a clean **
 total = 0                                         # Memory cache initialization (Prevents amnesia)
 
 while True:                                       # Continuous audit loop
-    user_value = input("Enter the Value: ")       # Raw input stream capture
-    if user_value.lower() == "quit":              # Case-insensitive sentinel value check
+    new_expense = input("Enter the Value: ")       # Raw input stream capture
+    if new_expense.lower() == "quit":              # Case-insensitive sentinel value check
         print(f"\nFINAL TOTAL: ${total:.2f}")       # Decoupled refined dashboard view
         break                                     # Graceful system kill-switch halt
 
     try:                                          # Protective shield initialization
-        total += float(user_value)                # Data transformation & ledger accumulation
+        total += float(new_expense)                # Data transformation & ledger accumulation
         print(f"The total now is: {total}")       # Real-time transaction feedback
     except ValueError:                            # Digital Poka-Yoke barrier intercept
         print("Invalid Data")                     # Fault-tolerant rollover execution
